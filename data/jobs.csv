@@ -1,4 +1,50 @@
 Date Found,Company,Role,ATS,Location,Loc Confidence,Link,Applied?,Source
+12/17/2026,alarmcom,Software Engineer,Greenhouse,"Needham, Massachusetts",US,https://job-boards.greenhouse.io/alarmcom/jobs/8980964002,No,New
+12/17/2026,alarmcom,Software Engineer II,Greenhouse,"Needham, Massachusetts",US,https://job-boards.greenhouse.io/alarmcom/jobs/8965468002,No,New
+12/17/2026,airbnb,Senior Fullstack Software Engineer,Greenhouse,"San Francisco, CA",US,https://careers.airbnb.com/positions/8495674?gh_jid=8495674,No,New
+12/17/2026,garnerhealth,Senior Machine Learning Operations Engineer,Greenhouse,"New York City, New York",US,https://job-boards.greenhouse.io/garnerhealth/jobs/6296867004,No,New
+12/17/2026,geotab,Senior AI Platform Developer,Greenhouse,"Detroit, Michigan - USA",US,https://job-boards.greenhouse.io/geotab/jobs/5485516008,No,New
+12/17/2026,geotab,Senior AI Platform Developer,Greenhouse,"Atlanta, Georgia - USA",US,https://job-boards.greenhouse.io/geotab/jobs/5485515008,No,New
+12/17/2026,gofasti,1218 - Data Analyst,Greenhouse,Remote,Unverified,https://careers.gofasti.com/job-application/6293491004?gh_jid=6293491004,No,New
+12/17/2026,gomotive,Senior Data Engineer,Greenhouse,United States - Remote,US,https://job-boards.greenhouse.io/gomotive/jobs/8980059002,No,New
+12/17/2026,gomotive,"Senior Solutions Engineer, Enterprise (Central)",Greenhouse,United States - Remote,US,https://job-boards.greenhouse.io/gomotive/jobs/8985293002,No,New
+12/17/2026,gomotive,"Senior Solutions Engineer, Enterprise (West)",Greenhouse,United States - Remote,US,https://job-boards.greenhouse.io/gomotive/jobs/8985294002,No,New
+12/17/2026,gomotive,"Software Engineer, Backend",Greenhouse,"Hybrid - San Francisco, California",US,https://job-boards.greenhouse.io/gomotive/jobs/8651445002,No,New
+12/17/2026,ancestry,AI Ops Specialist,Workday,Remote,Unverified,https://ancestry.wd501.myworkdayjobs.com/careers/job/Remote/AI-Ops-Specialist_R003513,No,New
+12/17/2026,assurant,Sr IT QA Analyst (Manual Testing | Automation | API Testing | SQL | Azure DevOps | AI | Agile),Workday,2 Locations,Unverified,https://assurant.wd1.myworkdayjobs.com/assurant_careers/job/Bengaluru/Sr-IT-QA-Analyst_R-115801-2,No,New
+12/17/2026,centene,"Data Analyst III Healthcare Analytics, SQL",Workday,3 Locations,Unverified,https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-III-Healthcare-Analytics--SQL_1674581-1,No,New
+12/17/2026,dupont,Data Analyst,Workday,5 Locations,Unverified,https://dupont.wd5.myworkdayjobs.com/jobs/job/Wimington-Delaware/Data-Analyst_251083W,No,New
+12/17/2026,ffive,Sr Solutions Engineer,Workday,2 Locations,Unverified,https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Buenos-Aires/Sr-Solutions-Engineer_RP1039764,No,New
+12/17/2026,guidewire,Senior Software Engineer - Data Platform and Analytics,Workday,"United States - Exton, PA",US,https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Exton-PA/Senior-Software-Engineer---Data-Platform-and-Analytics_JR_15583,No,New
+12/17/2026,guidewire,Software Engineer III - Cloud Platform,Workday,"United States - San Mateo, CA",US,https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Platform_JR_15560,No,New
+12/17/2026,guidewire,Software Architect - Data Platform and Analytics,Workday,"United States - Exton, PA",US,https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Exton-PA/Software-Architect---Data-Platform-and-Analytics_JR_15431-1,No,New
+12/17/2026,hiscox,Data Engineer,Workday,2 Locations,Unverified,https://hiscox.wd3.myworkdayjobs.com/hiscox_external_site/job/Lisbon/Data-Engineer_R0020478-1,No,New
+12/17/2026,hubinternational,"Senior Analyst, Commercial Lines Analytics",Workday,9 Locations,Unverified,https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Norwich-CT/Senior-Analyst--Commercial-Lines-Analytics_R0039795-1,No,New
+12/17/2026,huntington,Platform Engineer - AI Platform Sr,Workday,15 Locations,Unverified,https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Columbus-OH/Platform-Engineer---AI-Platform-Sr_R0078713-1,No,New
+12/17/2026,ilitch,Full Stack Software Engineer,Workday,"Detroit, MI",US,https://ilitch.wd5.myworkdayjobs.com/detroit-tigers/job/Detroit-MI/Full-Stack-Software-Engineer_R9898,No,New
+12/17/2026,jj,"Senior Engineer, Analytics & Productivity Solutions",Workday,4 Locations,Unverified,https://jj.wd5.myworkdayjobs.com/displacedemployees/job/Spring-House-Pennsylvania-United-States-of-America/Senior-Engineer--Analytics---Productivity-Solutions_R-113300,No,New
+12/17/2026,kansascity,Data Analyst,Workday,Kansas City Campus,US,https://kansascity.wd1.myworkdayjobs.com/jobs/job/Kansas-City-Campus/Data-Analyst_R-0003039,No,New
+12/17/2026,rb,INFRASTRUCTURE & HPC SYSTEMS ENGINEER,Workday,"Philadelphia, PA",US,https://rb.wd5.myworkdayjobs.com/frs/job/Philadelphia-PA/INFRASTRUCTURE---HPC-SYSTEMS-ENGINEER_R-0000034355,No,New
+12/17/2026,rhsc,Provider Operations Data Analyst,Workday,"Okemos, MI",US,https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Provider-Operations-Data-Analyst_JR101552-1,No,New
+12/17/2026,roche,"Machine Learning Scientist, Frontier Research, AI for Drug Discovery",Workday,New York City,US,https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/New-York-City/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458,No,New
+12/17/2026,sifive,Software Engineer - FPGA-Accelerated RTL Simulation,Workday,2 Locations,Unverified,https://sifive.wd1.myworkdayjobs.com/sifivecareers/job/Santa-Clara-California-United-States/Software-Engineer---FPGA-Accelerated-RTL-Simulation_R-101308,No,New
+12/17/2026,starfish,Model Based Systems Engineer,Workday,"Huntsville, AL",US,https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Model-Based-Systems-Engineer_R2130,No,New
+12/17/2026,starfish,CM DevSecOps Software Engineer (Senior),Workday,"Randolph AFB, TX",US,https://starfish.wd501.myworkdayjobs.com/careers/job/Randolph-AFB-TX/CM-DevSecOps-Software-Engineer--Senior-_R2243,No,New
+12/17/2026,basis-ai,Founding Solutions Architect - AI Accounting,Ashby,New York Office,US,https://jobs.ashbyhq.com/basis-ai/e83af19e-a5a3-4894-b9dc-2ae87c016c2e,No,New
+12/17/2026,cape,"Software Engineer, Backend",Ashby,"Hybrid: New York, NY",US,https://jobs.ashbyhq.com/cape/87e4fac9-9193-40d7-9b28-dbc73e55615c,No,New
+12/17/2026,embedding-vc,Data Scientist (B2B),Ashby,"San Carlos, CA",US,https://jobs.ashbyhq.com/embedding-vc/7e070354-747c-44f1-9490-aa231cdb7530,No,New
+12/17/2026,embedding-vc,"Senior Software Engineer, GTM",Ashby,"San Carlos, CA",US,https://jobs.ashbyhq.com/embedding-vc/fbb391fd-909c-4d37-8411-26643093784a,No,New
+12/17/2026,mercor,"Member of Technical Staff, Fraud Engineering",Ashby,New York City,US,https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70,No,New
+12/17/2026,notion,"Applied AI Architect, Enterprise",Ashby,"San Francisco, California",US,https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5,No,New
+12/17/2026,openai,"Software Engineer, Distributed Systems Reliability",Ashby,Seattle,US,https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23,No,New
+12/17/2026,openai,"Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",Ashby,New York City,US,https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904,No,New
+12/17/2026,openai,"Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",Ashby,San Francisco,US,https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa,No,New
+12/17/2026,reflectionai,Member of Technical Staff - Pre-Training Evals Infra (Inference),Ashby,"New York, NY",US,https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5,No,New
+12/17/2026,rillet,"Senior Software Engineer, Platform",Ashby,New York City,US,https://jobs.ashbyhq.com/rillet/acd40feb-d62d-4b08-b368-1b8478cb042f,No,New
+12/17/2026,wellth,Senior Data Engineer,Ashby,Remote,Unverified,https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb,No,New
+12/17/2026,hiregummy,AI Agents and Automations Specialist,BambooHR,Not specified,Unverified,https://hiregummy.bamboohr.com/careers/74,No,New
+12/17/2026,niyamit,Senior Software Engineer,BambooHR,"Ashburn, Virginia",US,https://niyamit.bamboohr.com/careers/470,No,New
+12/17/2026,northernlight,Software Engineer - Somerville MA,BambooHR,"Somerville, Massachusetts",US,https://northernlight.bamboohr.com/careers/61,No,New
 12/17/2026,bitgo,Senior Software Engineer - Accounting & Ledger Systems,Greenhouse,"Palo Alto, California, United States",US,https://job-boards.greenhouse.io/bitgo/jobs/8987295002,No,New
 12/17/2026,bitgo,Senior Software Engineer - Accounting & Ledger Systems,Greenhouse,"New York, United States",US,https://job-boards.greenhouse.io/bitgo/jobs/8987298002,No,New
 12/17/2026,blinkhealth,"Senior Software Engineer, IT (AI Automation)",Greenhouse,"New York, NY; Pittsburgh, PA; San Francisco, CA; Seattle, WA",US,https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002,No,New
